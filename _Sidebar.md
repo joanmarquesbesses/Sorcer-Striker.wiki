@@ -3,4 +3,4 @@
 3. [Design](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/Design)
 4. [UI](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/UI)
 5. [Audio](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/Audio)
-6. Art
+6. [Art](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/Art)
