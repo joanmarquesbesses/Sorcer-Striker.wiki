@@ -1,6 +1,6 @@
 # Cosmic Games Project 1: Sorcer Striker
 (LOGO)
-(NOMBRE "COSMIC GAMES")
+(NAME "COSMIC GAMES" IN SOME IMAGE FORMAT)
 
 # Game Title
 ![image](https://user-images.githubusercontent.com/85459149/221658608-6de30864-c476-4015-bf3f-1eb61a72e144.png)
@@ -10,7 +10,9 @@
 # Development Team
 (SHORT DESCRIPTION ABOUT US)
 
-(PONER AQUI LOS MIEMBROS)
+(WRITE DOWN TEAM'S MEMBERS FOLLOWING THE GUIDE)
 * (FULL NAME)
 * (RESPONASABILITY)
 * (GITHUB AND SOCIAL MEDIA)
+
+(TEAM PHOTO)
