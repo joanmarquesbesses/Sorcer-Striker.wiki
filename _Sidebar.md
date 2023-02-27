@@ -1,3 +1,3 @@
-1. HOME
-> TEAM
+1. Home
+Team
 2. GENERAL ANALYSIS
