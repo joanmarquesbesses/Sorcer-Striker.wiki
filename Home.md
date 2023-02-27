@@ -1,5 +1,9 @@
 # Cosmic Games Project 1: Sorcer Striker
+
 (LOGO)
+
+![image](https://user-images.githubusercontent.com/85459149/221700063-cea7c403-6d05-4ff7-9231-4795a208da19.png)
+
 (NAME "COSMIC GAMES" IN SOME IMAGE FORMAT)
 
 # Game Title
