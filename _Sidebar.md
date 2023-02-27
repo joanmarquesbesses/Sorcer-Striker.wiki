@@ -1,5 +1,5 @@
 1. Home
-2. General analysis
+2. [General Analysis](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/General-Analysis)
 3. Design
 4. UI
 5. Audio
