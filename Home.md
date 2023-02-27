@@ -7,6 +7,7 @@
 (NAME "COSMIC GAMES" IN SOME IMAGE FORMAT)
 
 ![marques joan](https://user-images.githubusercontent.com/85459149/221701813-08029a14-7246-473d-a3ed-43fc006c7fab.png)
+![marques joan](https://user-images.githubusercontent.com/85459149/221712118-74d18f74-9689-4160-bf8e-5214a3d89e6e.png)
 
 
 # Game Title
