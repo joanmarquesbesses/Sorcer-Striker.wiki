@@ -1,1 +1,1 @@
-Welcome to the Sorcer-Striker wiki!
+Cosmic Games Project 1: Sorcer Striker
