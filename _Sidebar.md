@@ -1,4 +1,4 @@
-1. Home
+1. [Home](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki)
 2. [General Analysis](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/General-Analysis)
 3. Design
 4. UI
