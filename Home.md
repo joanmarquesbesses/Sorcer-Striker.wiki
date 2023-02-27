@@ -11,7 +11,7 @@
 # Game Title
 ![image](https://user-images.githubusercontent.com/85459149/221658608-6de30864-c476-4015-bf3f-1eb61a72e144.png)
 
-(SHORT DESCRIPTION)
+WLAN EL PUTO AMO
 
 # Development Team
 (SHORT DESCRIPTION ABOUT US)
