@@ -8,14 +8,16 @@
 # Sorcer Strikers
 ![image](https://user-images.githubusercontent.com/85459149/221658608-6de30864-c476-4015-bf3f-1eb61a72e144.png)
 
-Descripcion del juego
+
 Sorcer Striker, known in Japan as Mahou Daisakusen (魔法大作戦, Magical Campaign) is a Shoot 'em Up game developed by Raizing and originally released in 1993 for Arcades. It is the first game in the Mahou trilogy, followed by Kingdom Grandprix and Dimahoo.
 
 The game was ported to both the Sharp X6800 and Fujitsu FM Towns in 1994 by Electronic Arts, and later ported to the PlayStation 4 in 2017 by M2. All of these ports remained Japan exclusive.
 
 # Our Team
  Salvador Bernades - Designer
- Github account(https://github.com/SalvaBernades)
+
+ [Github account](https://github.com/SalvaBernades)
+
  Andrea Doña - Managment
 
  Joan Marquès - Coding
