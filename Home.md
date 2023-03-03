@@ -3,6 +3,8 @@
 (LOGO)
 
 ![image](https://user-images.githubusercontent.com/85459149/221700063-cea7c403-6d05-4ff7-9231-4795a208da19.png)
+![image](https://user-images.githubusercontent.com/95372615/222770961-5d0c73c8-beec-4f02-a525-05ee16fae557.png)
+
 
 (NAME "COSMIC GAMES" IN SOME IMAGE FORMAT)
 
