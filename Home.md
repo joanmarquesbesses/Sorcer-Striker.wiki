@@ -15,16 +15,18 @@ The game was ported to both the Sharp X6800 and Fujitsu FM Towns in 1994 by Elec
 
 # Our Team
  Salvador Bernades - Designer
-
  [Github account](https://github.com/SalvaBernades)
 
  Andrea Doña - Managment
+ [Github account](https://github.com/poderoculto5)
 
  Joan Marquès - Coding
+ [Github account](https://github.com/joanmarquesbesses) 
 
  Biel Liñal - QA Tester 
+ [Github account]
 
  Justo Tiscornia - Artist
-
+ [Github account](https://github.com/Jusstox) 
 
 (TEAM PHOTO)
