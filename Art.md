@@ -56,6 +56,38 @@ Concept art
 
 ### Enemies 
 
+![1](https://user-images.githubusercontent.com/125653845/222985111-f35e742b-a672-4437-8622-6eecffbaebeb.PNG)
+
+![2](https://user-images.githubusercontent.com/125653845/222985115-ee986410-d757-4c0e-b42b-80e13070b97d.PNG)
+
+![3](https://user-images.githubusercontent.com/125653845/222985120-a7fb4c51-a9f2-42ad-9916-564e98a6e45b.PNG)
+
+![4](https://user-images.githubusercontent.com/125653845/222985124-96ff9d65-b425-4185-b43d-45a334f7ec19.PNG)
+
+![5](https://user-images.githubusercontent.com/125653845/222985127-85d91100-5a83-4743-8693-4eff9315000b.PNG)
+
+![6](https://user-images.githubusercontent.com/125653845/222985132-0a642019-9ffc-4bee-9839-5492580bf05b.PNG)
+
+![7](https://user-images.githubusercontent.com/125653845/222985139-22a1a619-dc66-4b9e-b8f6-388368b84805.PNG)
+
+![8](https://user-images.githubusercontent.com/125653845/222985144-d25fdc74-fb6f-4110-9004-c6d842286c69.PNG)
+
+![9](https://user-images.githubusercontent.com/125653845/222985149-d4c6ee1b-ec37-4fd5-b382-c208f9dd4273.PNG)
+
+![10](https://user-images.githubusercontent.com/125653845/222985155-b761e6fe-9eb1-4fb9-a128-573e343d2187.PNG)
+
+![12](https://user-images.githubusercontent.com/125653845/222985159-1b9952a6-cf35-4e76-9610-4af70f4159c9.PNG)
+
+### Tiles
+
+![1 (1)](https://user-images.githubusercontent.com/125653845/222985230-16a81b2e-1102-46fc-8f5f-dee6065839ed.png)
+
+![2 (1)](https://user-images.githubusercontent.com/125653845/222985233-39451492-4868-494f-a28c-42d909ecd9ec.png)
+
+![3 (1)](https://user-images.githubusercontent.com/125653845/222985235-e44045da-d96b-4f12-b06d-1cbc59343b1d.png)
+
+
+
 ## Level art
 
 The importance of the level art is to make the player understand the situation that they are playing in, how the game evolves.
