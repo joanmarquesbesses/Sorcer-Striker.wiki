@@ -5,7 +5,7 @@ No one knows when it happened. The expansion of the Goblins got stronger, until 
 All this worries King Cadwenner. He brought together all the knights and launched an attack on the Gobligan Empire, but it was a bad idea. The thing he gets from this attack is that the goblins are governed by one person but they think it's human and that the development and mass production of magical weapons was well underway.
 
 The King was surprised. Magical weapons that used mana to work, were known to exist. But no one had ever been able to reproduce them, and their full operation was limited and not well understood. The King foresaw the approaching end of his kingdom. But the Order of Knights themselves failed. After much debate, the King decided to place a bounty on the Gobligan King’s head. He has to wait for a hero to arrive.
-
+# 
 CHARACTERS
 
 Playable Characters:
@@ -94,7 +94,7 @@ trail of mines with homing bullets to the player.
 
 
 
-
+# 
 
 
 
@@ -111,7 +111,7 @@ Ice: equip the ship with extra cannons on both sides of the ship that covers the
 sides of the ship.
 
 Fire: equip the ship with extra cannons on both sides of the ship that fires homing projectiles.
-
+# 
 CONTROLS
 
 Joysticks: the joystick has 8 directions, up, down, right, left, diagonal-up-right, diagonal-up-left, diagonal-down-right and diagonal-down-left.
