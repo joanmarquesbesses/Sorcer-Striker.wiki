@@ -29,7 +29,7 @@ The King was surprised. Magical weapons that used mana to work, were known to ex
 
 ### **Non-Playable Characters:**
 
-Bosses Stage 1: Floating Castle Town
+**Bosses Stage 1: Floating Castle Town**
 
 1- _Alkeron_: is a giant turtle that has a castle on his back. He moves back at the same time he shoots you with torrents that can be destroyed.
 
@@ -44,14 +44,14 @@ Bosses Stage 1: Floating Castle Town
 ![](https://static.wikia.nocookie.net/eightingraizing/images/9/9d/BreathDragon.png/revision/latest/scale-to-width-down/139?cb=20181121163201)
 
 
-Bosses Stage 2: Brigadoon
+**Bosses Stage 2: Brigadoon**
 
 1- _Skull Howard the 3rd_: is a large ship with a skull face on the front and two mechanical arms with metal claws. He attacks with green blasts and with the claws.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/f/f9/SkullHoward3rd.png/revision/latest/scale-to-width-down/139?cb=20181121163341)
 
 
-Bosses Stage 3: Dark Dungeon
+**Bosses Stage 3: Dark Dungeon**
 
 1- _Banshintet_
 
@@ -59,14 +59,14 @@ Bosses Stage 3: Dark Dungeon
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/2/25/ViolentSlime.png/revision/latest/scale-to-width-down/139?cb=20181121163816)
 
-Bosses Stage 4: Valley of Ruins
+**Bosses Stage 4: Valley of Ruins**
 
 1- _Banshintet Special_: is Banshintet the son of the King Gobligan with an enormous floating machine shooting missiles from the wings and 2 beams from the front of the machine.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/3/3f/BashinetSpecialBatrider.png/revision/latest/scale-to-width-down/139?cb=20181121164410)
 
 
-Bosses Stage 5: Gobligan Capital
+**Bosses Stage 5: Gobligan Capital**
 
 1- _Giant Slug_: is a giant multi-segmented monster. He shoots the player while he moves along the stage, and it shoots a big ball with the mechanic of a cluster grenade.
 
@@ -77,7 +77,7 @@ Bosses Stage 5: Gobligan Capital
 ![](https://static.wikia.nocookie.net/eightingraizing/images/9/91/JunkGolem.png/revision/latest?cb=20181121164509)
 
 
-Bosses Stage 6: Coliseum
+**Bosses Stage 6: Coliseum**
 
 1- _Fire Dragon_: is a big 2-headed dragon with two rocket engines instead of arms. It shoots bullets and then fireballs.
 
