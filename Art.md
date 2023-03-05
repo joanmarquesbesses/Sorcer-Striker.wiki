@@ -38,3 +38,9 @@ The importance of the level art is to make the player understand the situation t
 
 At the start of the first stage we can see how the main character takes off from a spaceship and finds themselves on top of a forest.
 
+
+![sorcer striker playa](https://user-images.githubusercontent.com/125653845/222984098-68893a74-d1eb-4d00-a0a2-e86404ab9630.PNG)
+
+The next part of the stage takes place on see, after passing through a beach.
+
+
