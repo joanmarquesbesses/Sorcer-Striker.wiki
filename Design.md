@@ -111,7 +111,7 @@ Bosses Stage 6: Coliseum
 
 
 
-**GAMEPLAY **
+**GAMEPLAY**
 
 In Sorcer Striker you control different ships depending on the character you choose. This ship shoots normal projectiles with one button and  another to launch a screen-cleaning bomb. 
 These normal projectiles can be powered with coins that you can collect by shooting a bag with those that will appear during the level. As the stage goes by, there will appear some big fairies with a chest that if you shoot them they will drop magical books that equip the ship with a secondary shoot that can be powered up by collecting more books of the same color.
