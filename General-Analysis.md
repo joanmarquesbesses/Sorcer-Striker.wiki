@@ -1,12 +1,12 @@
 # General analysis 
 
-#Genre
+# Genre
 
 
 Sorcer Striker was created in 1993 by Raizing (now known as Eighting) it is a vertically scrolling shooter arcade game , it was released in Japan and Europe by Able Corporation. It also was Raizing's debut video game.
 
 
-#Similar Gamer
+# Similar Games
 
 Air duel
 Where To advance through the levels, the player chooses between a jet fighter and a helicopter, shoots foes from above and below, gathers power-ups, and takes out bosses.
@@ -16,9 +16,8 @@ Where To advance through the levels, the player chooses between a jet fighter an
 
 
 Nebulas ray
-The conflict between mankind and the Master Force, an interplanetary organization, is the central theme of the narrative. A prototype starfighter called the Fighting Ray is sent into action in the hopes of finally defeating the Master Force after the fictional planet Marinarc, the base of operations of the resistance, is destroyed by the Master Force.
 
-During six scrolling, more challenging stages, the user controls the Fighting Ray. The goal in these stages is to eliminate continuously moving enemy formations while avoiding collisions with them, their projectiles, and stage obstacles like asteroids.
+The conflict between mankind and the Master Force, an interplanetary organization, is the central theme of the narrative. A prototype starfighter called the Fighting Ray is sent into action in the hopes of finally defeating the Master Force after the fictional planet Marinarc, the base of operations of the resistance, is destroyed by the Master Force.
 
 
 ![image](https://user-images.githubusercontent.com/95372615/222962360-ba080173-8e33-4862-bbfb-3154165eb85f.png)
