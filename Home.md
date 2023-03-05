@@ -28,7 +28,7 @@ The game was ported to both the Sharp X6800 and Fujitsu FM Towns in 1994 by Elec
 
  Biel Liñal - QA Tester 
  
- [Github account]
+ [Github account](https://github.com/Biellg)
 
  Justo Tiscornia - Artist
  
