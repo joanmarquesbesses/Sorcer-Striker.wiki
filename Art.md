@@ -27,6 +27,36 @@ Sorcer strike manga
 
 Concept art
 
+## Sprites
+### Background
+
+![Background-floatingcastle-1](https://user-images.githubusercontent.com/125653845/222984773-d3438e53-10f5-454e-998c-dc3338df2fb2.png)
+
+![Background-floatingcastle-2 (1)](https://user-images.githubusercontent.com/125653845/222984782-750db723-885e-4714-83e0-8123906d9620.png)
+
+![Background-floatingcastle-3](https://user-images.githubusercontent.com/125653845/222984792-ee9081fe-f3f4-4cf1-aaf5-c259c21ff558.png)
+
+![Background-floatingcastle-4](https://user-images.githubusercontent.com/125653845/222984805-411dc31f-eafb-44cc-a886-bc826f66c1db.png)
+
+![Background-floatingcastle-5](https://user-images.githubusercontent.com/125653845/222984810-0d2180de-9773-4342-9bdc-4101df79e982.png)
+
+![Background-forest](https://user-images.githubusercontent.com/125653845/222984825-373917ad-8754-438f-bdc4-48a858f29ae6.png)
+
+![Background-inicio](https://user-images.githubusercontent.com/125653845/222984831-a13d8d8a-42f4-460f-bfc3-0b69af75b198.png)
+
+![Background-inicio](https://user-images.githubusercontent.com/125653845/222984837-3be9851c-5093-4132-87c7-000400fec638.png)
+
+![Background-menu](https://user-images.githubusercontent.com/125653845/222984840-69a07228-2ca3-45c7-a354-e0c88710b4fd.png)
+
+![Background-stage1-1](https://user-images.githubusercontent.com/125653845/222984843-70b6c5c4-06a3-491d-92b6-2b093505f37f.png)
+
+![Background-stage1-2](https://user-images.githubusercontent.com/125653845/222984853-091d071a-0a46-4631-8756-a3c419902b71.png)
+
+![Background-stage1-3](https://user-images.githubusercontent.com/125653845/222984860-84a61cf2-b947-4fe4-94bc-67681f0afe6d.png)
+
+![Background-water](https://user-images.githubusercontent.com/125653845/222984863-6d963cce-9c8b-4188-bce0-250ae2b091fa.png)
+
+
 ## Level art
 
 The importance of the level art is to make the player understand the situation that they are playing in, how the game evolves.
