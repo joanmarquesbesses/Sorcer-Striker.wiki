@@ -7,7 +7,14 @@ should include all animations and be ordered correctly.
 
 ## Mood analysis and concept art
 
-Sorcer Striker is a pixel art game, fantasy based, with a mixture of medieval architecture and modern/futuristic military. We can see this throghout the whole game, with structures such as castles and dungeons and enemies such as tanks, spaceships and hybrids between animals and weapons.
+Sorcer Striker is a pixel art game, based in medieval fantasy.
+This game uses a mixture between medieval architecture and modern (even futuristic) style combining itself with a war setting.
+That way the game develops a military thematic to be able to associate these concepts into a single idea.
+From this thematic, we can also see that the structures, such as the castles and the dungeons, are easy to recognise joining those ideas with enemies like tanks or fantastic animals like a castle transforming into a turtle.
+We see how medieval fantasy mixes galactic futurism, which to makes it easier to understand this scenography they add spaceships and special abilities such as lasers.
+With all of these we have an action game with animals and unique weapons.
+
+
 
 
 
