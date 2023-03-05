@@ -134,6 +134,7 @@ Fire: equip the ship with extra cannons on both sides of the ship that fires hom
 ![](https://static.wikia.nocookie.net/eightingraizing/images/4/45/IconHomingSS.png/revision/latest?cb=20190122155815)
 
 # 
+
 **CONTROLS**
 
 Joysticks: the joystick has 8 directions, up, down, right, left, diagonal-up-right, diagonal-up-left, diagonal-down-right and diagonal-down-left.
