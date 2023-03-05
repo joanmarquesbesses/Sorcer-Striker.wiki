@@ -3,6 +3,8 @@
 
 [Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker#cite_note-WFT-10) was created in 1993 by Raizing (now known as Eighting) it is a [vertically scrolling shooter](https://en.wikipedia.org/wiki/Vertically_scrolling_video_game) arcade game , it was released in Japan and Europe by Able Corporation. It also was Raizing's debut video game.
 
+![image](https://user-images.githubusercontent.com/95372615/222962909-92994bc9-f14d-4dd3-8e68-1d0b62f31476.png)
+
 
 ## Similar Games
 
