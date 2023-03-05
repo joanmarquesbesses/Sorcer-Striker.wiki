@@ -10,11 +10,11 @@ The King was surprised. Magical weapons that used mana to work, were known to ex
 
 ### **Playable Characters:**
 
-_Gain the Fighter_: is a bounty hunter and a knight that always travels with his pet monkey Shain in search of an ultimate weapon. He pilots the Valhallizer. Gain seeks the bounty of the Goblins King head to buy any weapon he wants.
+**_Gain the Fighter_**: is a bounty hunter and a knight that always travels with his pet monkey Shain in search of an ultimate weapon. He pilots the Valhallizer. Gain seeks the bounty of the Goblins King head to buy any weapon he wants.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/0/06/GainSSIcon.png/revision/latest?cb=20180930183302)
 
-_Chitta the Witch_: is a young magic witch and the granddaughter of one of the legendary heroes that save the world of evil. She pilots the Gun-Dalf, it was from his grandfather. She wants to live adventures.
+**_Chitta the Witch_**: is a young magic witch and the granddaughter of one of the legendary heroes that save the world of evil. She pilots the Gun-Dalf, it was from his grandfather. She wants to live adventures.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/2/24/ChittaSSIcon.png/revision/latest?cb=20180930183301)
 
