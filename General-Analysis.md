@@ -1,7 +1,7 @@
 # Genre
 
 
-Sorcer Striker was created in 1993 by Raizing (now known as Eighting) it is a vertically scrolling shooter arcade game , it was released in Japan and Europe by Able Corporation. It also was Raizing's debut video game.
+Sorcer Striker was created in 1993 by Raizing (now known as Eighting) it is a [vertically scrolling shooter] (https://en.wikipedia.org/wiki/Vertically_scrolling_video_game) arcade game , it was released in Japan and Europe by Able Corporation. It also was Raizing's debut video game.
 
 
 # Similar Games
