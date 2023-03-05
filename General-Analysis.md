@@ -90,6 +90,6 @@ FM TOWN computer
 
 And its latest port was In 2017 Sorcer Strikers where it was added to Playstation 4 where an easier mode was implemented to the game.
 
-![image](https://user-images.githubusercontent.com/95372615/222971324-87a69ae4-79e5-4643-8f28-38ac15cd6c52.png)
+![image](https://user-images.githubusercontent.com/95372615/222983429-c83253d5-2a2f-4f72-aa6b-03dde1234c37.png)
 
 
