@@ -42,4 +42,4 @@ Game Over 0:05
 
 SFX list [link](https://github.com/joanmarquesbesses/Sorcer-Striker/tree/main/SorcerStriker/SFX) (.wav)
 
-It includes all SFX of the game.
+It includes all SFX of the game (shoots, explosion, plane sounds, enemy abilities, confirm selection,...).
