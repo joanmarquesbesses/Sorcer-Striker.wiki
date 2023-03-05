@@ -1,4 +1,17 @@
-Audio (10%):
-- Music: List of each music track with a screenshot of the area where it plays (use ogg format).
-- FX: List of effects that the game use and the events that fire them (use wav format).
-- Individual links to all the files in wav and ogg format
+# Game Music
+
+**1. Intro of the game and main menu**
+
+Destiny & Ambition 0:28
+
+**2. Player selection**
+
+Inspire 0:14 (Also used for stage 6)
+
+**3. Stage 1**
+
+Sorcer Striker 1:29
+
+**3. Boss fight**
+
+Exclaim Targets 1:04	
