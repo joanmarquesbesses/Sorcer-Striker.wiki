@@ -108,16 +108,16 @@ These normal projectiles can be powered with coins that you can collect by shoot
 
 ### Power ups:
 
-Wind: equip the ship with extra cannons on both sides of the ship that fires strong frontal attacks.
+* **Wind:** equip the ship with extra cannons on both sides of the ship that fires strong frontal attacks.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/3/3e/IconFrontalSS.png/revision/latest?cb=20190122155739)
 
-Ice: equip the ship with extra cannons on both sides of the ship that covers the 
+* **Ice:** equip the ship with extra cannons on both sides of the ship that covers the 
 sides of the ship.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/c/c4/IconWideSS.png/revision/latest?cb=20190122155802)
 
-Fire: equip the ship with extra cannons on both sides of the ship that fires homing projectiles.
+* **Fire:** equip the ship with extra cannons on both sides of the ship that fires homing projectiles.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/4/45/IconHomingSS.png/revision/latest?cb=20190122155815)
 
