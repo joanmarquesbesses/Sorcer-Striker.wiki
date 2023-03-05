@@ -41,3 +41,5 @@ Game Over 0:05
 # Game SFX
 
 SFX list link (.wav)
+
+It includes all SFX of the game.
