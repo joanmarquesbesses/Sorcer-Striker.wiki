@@ -16,7 +16,6 @@ Where To advance through the levels, the player chooses between a jet fighter an
 
 
 
-
 ### [Nebulas ray](https://en.wikipedia.org/wiki/NebulasRay)
 
 ![image](https://user-images.githubusercontent.com/95372615/222962360-ba080173-8e33-4862-bbfb-3154165eb85f.png)
@@ -62,3 +61,18 @@ Graphics Custom 208pin QFP: GP9001 L7A0498 TOA PLAN
 
 
 ## History of the game 
+
+As it was stated earlier [Sorcer Strikers](https://en.wikipedia.org/wiki/Sorcer_Striker#cite_note-WFT-10)was launched in 1993, later it was ported to other platforms.
+ 
+At first it was ported to the X68000 or X68k on the 16th of December of 1994, a computer that was only available in japan by Electronic Arts Victor
+![image](https://user-images.githubusercontent.com/95372615/222971127-a036edbb-91f2-4101-b84c-4252ed6cd90f.png)
+AN X68K
+
+it would later be ported to  FM Towns, another computer from japan, and also be published by Electronic Arts Victor
+![image](https://user-images.githubusercontent.com/95372615/222971249-05734158-94c3-4b4b-bb53-982f65027bde.png)
+FM TOWN computer
+
+And its latest port was In 2017 Sorcer Strikers where it was added to Playstation 4 where an easier mode was implemented to the game.
+![image](https://user-images.githubusercontent.com/95372615/222971324-87a69ae4-79e5-4643-8f28-38ac15cd6c52.png)
+
+
