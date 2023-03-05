@@ -1,5 +1,3 @@
-# UI
-
 ## Starting the game
 
 
