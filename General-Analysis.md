@@ -8,7 +8,7 @@
 
 ## Similar Games
 
-[Air duel](https://en.wikipedia.org/wiki/Air_Duel)
+### [Air duel](https://en.wikipedia.org/wiki/Air_Duel)
 
 ![image](https://user-images.githubusercontent.com/95372615/222962323-737f7c22-b9c3-4074-8064-468ccb5c35c2.png)
 
@@ -17,7 +17,7 @@ Where To advance through the levels, the player chooses between a jet fighter an
 
 
 
-[Nebulas ray](https://en.wikipedia.org/wiki/NebulasRay)
+### [Nebulas ray](https://en.wikipedia.org/wiki/NebulasRay)
 
 ![image](https://user-images.githubusercontent.com/95372615/222962360-ba080173-8e33-4862-bbfb-3154165eb85f.png)
 
@@ -25,7 +25,7 @@ The conflict between mankind and the Master Force, an interplanetary organizatio
 
 
 
-[Gunbird](https://en.wikipedia.org/wiki/Gunbird)
+### [Gunbird](https://en.wikipedia.org/wiki/Gunbird)
 
 ![image](https://user-images.githubusercontent.com/95372615/222962519-c0ba569c-29d8-4f13-9ad9-0d17f2e3e1fe.png)
 
