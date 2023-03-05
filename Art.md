@@ -38,9 +38,27 @@ The importance of the level art is to make the player understand the situation t
 
 At the start of the first stage we can see how the main character takes off from a spaceship and finds themselves on top of a forest.
 
-
 ![sorcer striker playa](https://user-images.githubusercontent.com/125653845/222984098-68893a74-d1eb-4d00-a0a2-e86404ab9630.PNG)
 
-The next part of the stage takes place on see, after passing through a beach.
+The next part of the stage takes place on sea, after passing through a beach.
 
+![sorcer striker 2](https://user-images.githubusercontent.com/125653845/222984203-a7912cc5-3d53-472b-8796-9e647ada7ee1.PNG)
+
+After the sea we find ourselves in the entrance of a castle.
+
+![sorcer striker 3](https://user-images.githubusercontent.com/125653845/222984265-74ae8086-6771-4382-a375-55606dcabaf5.PNG)
+
+Inside of the castle we fight against a castle/turtle.
+
+![sorcer striker 4](https://user-images.githubusercontent.com/125653845/222984292-b6fc6564-6d25-4bf0-a350-ad01c4856d24.PNG)
+
+We also have to fight against tanks.
+
+![sorcer striker 5](https://user-images.githubusercontent.com/125653845/222984312-b54ef30d-dd1a-4e62-ba01-4405703b7bbd.PNG)
+
+At the end of the castle we come back to the forest.
+
+![sorcer striker 6](https://user-images.githubusercontent.com/125653845/222984405-06e0cc34-6559-4141-bb23-3be54daf8cc1.PNG)
+
+In the final part of the level we have to fight the boss.
 
