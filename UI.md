@@ -11,7 +11,8 @@ The first thing it appears when the player enters the game is this little explan
 ## Main Screen
 Then it shows the main menu screen to start playing the game:
 
-![UI-menu r](https://user-images.githubusercontent.com/125651873/222981781-d22288aa-67c6-43e9-bccc-4aa360d45406.png) ![UI-menu1 r](https://user-images.githubusercontent.com/125651873/222981782-55f0b80a-0d88-4bd8-93bb-f242e16e2770.png)
+![UI-menu r](https://user-images.githubusercontent.com/125651873/222981781-d22288aa-67c6-43e9-bccc-4aa360d45406.png) 
+![UI-menu1 r](https://user-images.githubusercontent.com/125651873/222981782-55f0b80a-0d88-4bd8-93bb-f242e16e2770.png)
 
 
 ## Character Select
