@@ -18,11 +18,11 @@ The King was surprised. Magical weapons that used mana to work, were known to ex
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/2/24/ChittaSSIcon.png/revision/latest?cb=20180930183301)
 
-_Miyamoto the Samurai Dragon_: is a dragon that is an orphan because his parents died during a great war when he was at a young age. He was adopted by an old ninja master that taught him the ways of Ninjutsu and Bushido, and he grew as a skilled swordsman. He doesn't have a ship, he flies around the stage. Miyamoto wants to take revenge on Tsumujimaru because he killed his master.
+**_Miyamoto the Samurai Dragon_**: is a dragon that is an orphan because his parents died during a great war when he was at a young age. He was adopted by an old ninja master that taught him the ways of Ninjutsu and Bushido, and he grew as a skilled swordsman. He doesn't have a ship, he flies around the stage. Miyamoto wants to take revenge on Tsumujimaru because he killed his master.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/2/2c/MiyamotoSSIcon.png/revision/latest?cb=20180930183302)
 
-_Bornnam the Necromancer_: is an old sorcerer that has a relation with Chitta’s grandfather whom he fought with in a great war long ago. He studies dark magic and his hobby consists in collecting bones and that made the people hate and fear him. He pilots the Golgodian. Bornman wants to fight against the Goblins to test his magical powers.
+**_Bornnam the Necromancer_**: is an old sorcerer that has a relation with Chitta’s grandfather whom he fought with in a great war long ago. He studies dark magic and his hobby consists in collecting bones and that made the people hate and fear him. He pilots the Golgodian. Bornman wants to fight against the Goblins to test his magical powers.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/d/d9/BornnamSSIcon.png/revision/latest?cb=20180930183300)
 
