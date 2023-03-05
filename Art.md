@@ -5,6 +5,6 @@ should include all animations and be ordered correctly.
 - Level art: Analysis of each level art and it’s tileset ready to be used as a png.
 - Only use power of two image resolutions (256x256, 128x64, ...).
 
-Mood analysis# 
+## Mood analysis
 
 Sorcer Striker is a pixel art game, fantasy based, with a mixture of medieval architecture and modern/futuristic military. We can see this throghout the whole game, with structures such as castles and dungeons and enemies such as tanks, spaceships and hybrids between animals and weapons.
