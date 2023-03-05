@@ -34,7 +34,7 @@ Round Clear 0:05
 
 **6. Game Over**
 
-Round Clear 0:05
+Game Over 0:05
 
 ![0007](https://user-images.githubusercontent.com/85459149/222982896-edcf5ed0-dde9-4836-81ba-2a2d42b339fe.png)
 
