@@ -33,3 +33,15 @@ Sorcer strike manga
 ![Sorcer_Striker_prototype_design_notes](https://user-images.githubusercontent.com/125653845/222982994-42cf2f44-eea2-409b-a941-7aec47cfb4ca.jpg)
 
 Concept art
+
+## Level art
+
+The importance of the level art is to make the player understand the situation that they are playing in, how the game evolves.
+
+ Of course it has to be on par with the narrative.
+
+
+![sorcerstriker1](https://user-images.githubusercontent.com/125653845/222983815-145498a8-39bf-481f-b5cc-b44e25b522ea.PNG)
+
+At the start of the first stage we can see how the main character takes off from a spaceship and finds themselves on top of a forest.
+
