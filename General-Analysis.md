@@ -69,7 +69,7 @@ Graphics Custom 208pin QFP: GP9001 L7A0498 TOA PLAN
 
 ## History of the game 
 
-As it was stated earlier [Sorcer Strikers](https://en.wikipedia.org/wiki/Sorcer_Striker#cite_note-WFT-10)was launched in 1993, later it was ported to other platforms.
+As it was stated earlier [Sorcer Strikers](https://en.wikipedia.org/wiki/Sorcer_Striker#cite_note-WFT-10) was launched in 1993, later it was ported to other platforms.
  
 At first it was ported to the X68000 or X68k on the 16th of December of 1994, a computer that was only available in japan by Electronic Arts Victor
 
