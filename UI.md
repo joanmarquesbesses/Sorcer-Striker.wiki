@@ -19,3 +19,8 @@ There are all the letters and little objects that are used in the UI:
 ![UI-general](https://user-images.githubusercontent.com/125651873/222982070-e58367f0-1dc2-47dc-b411-71ae7ed0c3ae.jpg)
 
 
+![0000](https://user-images.githubusercontent.com/125651873/222982537-d17728f0-6bba-4e36-ad34-ca3455374ac2.png)
+![0009](https://user-images.githubusercontent.com/125651873/222982538-a1f29a92-9ac4-4a66-a223-83770a45da30.png)
+![0010](https://user-images.githubusercontent.com/125651873/222982539-30f2c72c-e4cd-42fc-bd75-7aff7410368f.png)
+![0011](https://user-images.githubusercontent.com/125651873/222982540-15888207-59c5-4498-83c0-7fdadaf3bfb2.png)
+
