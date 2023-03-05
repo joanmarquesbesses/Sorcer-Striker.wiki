@@ -1,14 +1,14 @@
-**NARRATIVE STRUCTURE**
+# **NARRATIVE STRUCTURE**
 
 No one knows when it happened. The expansion of the Goblins got stronger, until they at last succeeded in making an Empire of their own.
 
 All this worries King Cadwenner. He brought together all the knights and launched an attack on the Gobligan Empire, but it was a bad idea. The thing he gets from this attack is that the goblins are governed by one person but they think it's human and that the development and mass production of magical weapons was well underway.
 
 The King was surprised. Magical weapons that used mana to work, were known to exist. But no one had ever been able to reproduce them, and their full operation was limited and not well understood. The King foresaw the approaching end of his kingdom. But the Order of Knights themselves failed. After much debate, the King decided to place a bounty on the Gobligan King’s head. He has to wait for a hero to arrive.
-# 
-**CHARACTERS**
 
-Playable Characters:
+# **CHARACTERS**
+
+### **Playable Characters:**
 
 _Gain the Fighter_: is a bounty hunter and a knight that always travels with his pet monkey Shain in search of an ultimate weapon. He pilots the Valhallizer. Gain seeks the bounty of the Goblins King head to buy any weapon he wants.
 
@@ -27,15 +27,7 @@ _Bornnam the Necromancer_: is an old sorcerer that has a relation with Chitta’
 ![](https://static.wikia.nocookie.net/eightingraizing/images/d/d9/BornnamSSIcon.png/revision/latest?cb=20180930183300)
 
 
-
-
-
-
-
-
-
-
-Non-Playable Characters:
+### **Non-Playable Characters:**
 
 Bosses Stage 1: Floating Castle Town
 
@@ -107,18 +99,14 @@ Bosses Stage 6: Coliseum
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/1/17/GobliganEmperor.png/revision/latest?cb=20181121170120)
 
-# 
-
-
-
-**GAMEPLAY**
+# **GAMEPLAY**
 
 In Sorcer Striker you control different ships depending on the character you choose. This ship shoots normal projectiles with one button and  another to launch a screen-cleaning bomb. 
 These normal projectiles can be powered with coins that you can collect by shooting a bag with those that will appear during the level. As the stage goes by, there will appear some big fairies with a chest that if you shoot them they will drop magical books that equip the ship with a secondary shoot that can be powered up by collecting more books of the same color.
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/3/33/IconBombSS.png/revision/latest?cb=20190122155830)
 
-Power ups:
+### Power ups:
 
 Wind: equip the ship with extra cannons on both sides of the ship that fires strong frontal attacks.
 
@@ -133,9 +121,7 @@ Fire: equip the ship with extra cannons on both sides of the ship that fires hom
 
 ![](https://static.wikia.nocookie.net/eightingraizing/images/4/45/IconHomingSS.png/revision/latest?cb=20190122155815)
 
-# 
-
-**CONTROLS**
+# **CONTROLS**
 
 Joysticks: the joystick has 8 directions, up, down, right, left, diagonal-up-right, diagonal-up-left, diagonal-down-right and diagonal-down-left.
 
