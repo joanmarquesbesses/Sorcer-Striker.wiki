@@ -9,18 +9,21 @@ Sorcer Striker was created in 1993 by Raizing (now known as Eighting) it is a ve
 # Similar Games
 
 Air duel
+
+![image](https://user-images.githubusercontent.com/95372615/222962323-737f7c22-b9c3-4074-8064-468ccb5c35c2.png)
+
 Where To advance through the levels, the player chooses between a jet fighter and a helicopter, shoots foes from above and below, gathers power-ups, and takes out bosses.
 
 
-![image](https://user-images.githubusercontent.com/95372615/222962323-737f7c22-b9c3-4074-8064-468ccb5c35c2.png)
 
 
 Nebulas ray
 
+![image](https://user-images.githubusercontent.com/95372615/222962360-ba080173-8e33-4862-bbfb-3154165eb85f.png)
+
 The conflict between mankind and the Master Force, an interplanetary organization, is the central theme of the narrative. A prototype starfighter called the Fighting Ray is sent into action in the hopes of finally defeating the Master Force after the fictional planet Marinarc, the base of operations of the resistance, is destroyed by the Master Force.
 
 
-![image](https://user-images.githubusercontent.com/95372615/222962360-ba080173-8e33-4862-bbfb-3154165eb85f.png)
 
 
  Gunbird
