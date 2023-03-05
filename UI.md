@@ -1,8 +1,3 @@
-UI (15%):
-- Workflow of menus: intro, high scores, end game, etc.
-- HUD Analysis: each area of the in-game UI explained.
-- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
-
 The first thing it appears when the player enters the game is this little explanation about the history of the game:
 
 ![UI-inicio2 r](https://user-images.githubusercontent.com/125651873/222981798-e0cdc054-e88b-43dd-b974-2b85b88e6968.png)
