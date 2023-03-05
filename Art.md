@@ -42,8 +42,6 @@ Concept art
 
 ![Background-forest](https://user-images.githubusercontent.com/125653845/222984825-373917ad-8754-438f-bdc4-48a858f29ae6.png)
 
-![Background-inicio](https://user-images.githubusercontent.com/125653845/222984831-a13d8d8a-42f4-460f-bfc3-0b69af75b198.png)
-
 ![Background-inicio](https://user-images.githubusercontent.com/125653845/222984837-3be9851c-5093-4132-87c7-000400fec638.png)
 
 ![Background-menu](https://user-images.githubusercontent.com/125653845/222984840-69a07228-2ca3-45c7-a354-e0c88710b4fd.png)
@@ -56,6 +54,7 @@ Concept art
 
 ![Background-water](https://user-images.githubusercontent.com/125653845/222984863-6d963cce-9c8b-4188-bce0-250ae2b091fa.png)
 
+### Enemies 
 
 ## Level art
 
