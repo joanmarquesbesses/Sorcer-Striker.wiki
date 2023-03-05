@@ -125,8 +125,8 @@ sides of the ship.
 
 Joysticks: the joystick has 8 directions, up, down, right, left, diagonal-up-right, diagonal-up-left, diagonal-down-right and diagonal-down-left.
 
-A: This button is the normal shot with the poker app mentioned previously.
+**A:** This button is the normal shot with the poker app mentioned previously.
 
-B: This one is to launch a screen-cleaning bomb.
+**B:** This one is to launch a screen-cleaning bomb.
 
 With the joystick you can travel around the menu and the same with the A and B buttons.
