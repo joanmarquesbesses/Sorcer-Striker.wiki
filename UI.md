@@ -5,25 +5,20 @@
 
 The first thing it appears when the player enters the game is this little explanation about the history of the game:
 
-![UI-inicio2 r](https://user-images.githubusercontent.com/125651873/222981798-e0cdc054-e88b-43dd-b974-2b85b88e6968.png)
-![UI-Inicio](https://user-images.githubusercontent.com/125651873/222981801-ec6efe42-28e3-4743-9215-5ee0402e8b75.jpg)
+![UI-inicio2 r](https://user-images.githubusercontent.com/125651873/222981798-e0cdc054-e88b-43dd-b974-2b85b88e6968.png) ![UI-Inicio](https://user-images.githubusercontent.com/125651873/222981801-ec6efe42-28e3-4743-9215-5ee0402e8b75.jpg)
 
 
 ## Main Screen
 Then it shows the main menu screen to start playing the game:
 
-![UI-menu r](https://user-images.githubusercontent.com/125651873/222981781-d22288aa-67c6-43e9-bccc-4aa360d45406.png)
-![UI-menu1 r](https://user-images.githubusercontent.com/125651873/222981782-55f0b80a-0d88-4bd8-93bb-f242e16e2770.png)
+![UI-menu r](https://user-images.githubusercontent.com/125651873/222981781-d22288aa-67c6-43e9-bccc-4aa360d45406.png) ![UI-menu1 r](https://user-images.githubusercontent.com/125651873/222981782-55f0b80a-0d88-4bd8-93bb-f242e16e2770.png)
 
 
 ## Character Select
 
 The Screens show how it looks to select your character/ship
 
-![0000](https://user-images.githubusercontent.com/125651873/222982537-d17728f0-6bba-4e36-ad34-ca3455374ac2.png)
-![0009](https://user-images.githubusercontent.com/125651873/222982538-a1f29a92-9ac4-4a66-a223-83770a45da30.png)
-![0010](https://user-images.githubusercontent.com/125651873/222982539-30f2c72c-e4cd-42fc-bd75-7aff7410368f.png)
-![0011](https://user-images.githubusercontent.com/125651873/222982540-15888207-59c5-4498-83c0-7fdadaf3bfb2.png)
+![0000](https://user-images.githubusercontent.com/125651873/222982537-d17728f0-6bba-4e36-ad34-ca3455374ac2.png) ![0009](https://user-images.githubusercontent.com/125651873/222982538-a1f29a92-9ac4-4a66-a223-83770a45da30.png) ![0010](https://user-images.githubusercontent.com/125651873/222982539-30f2c72c-e4cd-42fc-bd75-7aff7410368f.png) ![0011](https://user-images.githubusercontent.com/125651873/222982540-15888207-59c5-4498-83c0-7fdadaf3bfb2.png)
 
 
 ## End Game 
