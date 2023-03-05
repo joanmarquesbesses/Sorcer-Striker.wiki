@@ -1,5 +1,3 @@
-# General analysis 
-
 # Genre
 
 
