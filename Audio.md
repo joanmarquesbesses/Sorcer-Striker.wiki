@@ -1,6 +1,6 @@
 # Game Music
 
-Music list link (.ogg)
+Music list [link](https://github.com/joanmarquesbesses/Sorcer-Striker/tree/main/SorcerStriker/Assests/music) (.ogg)
 
 **1. Intro of the game and main menu**
 
