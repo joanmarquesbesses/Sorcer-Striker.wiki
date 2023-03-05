@@ -40,6 +40,6 @@ Game Over 0:05
 
 # Game SFX
 
-SFX list link (.wav)
+SFX list [link](https://github.com/joanmarquesbesses/Sorcer-Striker/tree/main/SorcerStriker/SFX) (.wav)
 
 It includes all SFX of the game.
