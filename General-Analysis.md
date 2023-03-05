@@ -31,3 +31,23 @@ The conflict between mankind and the Master Force, an interplanetary organizatio
 
 In this game the objective of the game is to collect all four pieces of a magic mirror, which, when collected, grants the player's single wish. There are seven vertically scrolling stages in the game. The first four of them are concentrated on gathering mirror pieces, while the latter three are concentrated on reaching the temple. There are two tiers of difficulty. In this method, the story restarts at the beginning with a harder level of difficulty when you finish it.
 
+
+## Technical Profile
+
+CPU: The arcade had a Central Processor [Motorola 68000](https://es.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog Z80](https://es.wikipedia.org/wiki/Motorola_68000) at 4MHz.
+
+GPU
+Hardware used in the arcade machine is the [TOAPLAN VERSION 2](https://www.system16.com/hardware.php?id=967)
+
+CPU: MC68000P10, TMP68HC000N-16
+Sound CPU/MCU: HD647180X0FS6 (Hitachi Z180 Compatible CPU with internal 16k ROM), Z84C0006PEC (Z80), NEC V25
+Sound Chips:
+YM3812 + YM3014B (DAC)
+YM2151 + YM3014B
+YM2151 + YM3014B + M6295
+YM2151 + YM3012 (DAC) + M6295 + M6295
+YMZ280B-F + YAC516-E (DAC)
+Graphics Custom 208pin QFP: GP9001 L7A0498 TOA PLAN
+
+
+## History of the game 
