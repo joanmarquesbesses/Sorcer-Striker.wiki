@@ -35,11 +35,18 @@ In this game the objective of the game is to collect all four pieces of a magic 
 ## Technical Profile
 
 CPU: The arcade had a Central Processor [Motorola 68000](https://es.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog Z80](https://es.wikipedia.org/wiki/Motorola_68000) at 4MHz.
+![image](https://user-images.githubusercontent.com/95372615/222963337-b930d6e6-d960-4c4a-bf94-286565fea2e5.png)Motorola 68000
+
+![image](https://user-images.githubusercontent.com/95372615/222963391-59966e50-7601-4ad4-b439-db9356a98597.png)Zilog Z80
 
 GPU
 Hardware used in the arcade machine is the [TOAPLAN VERSION 2](https://www.system16.com/hardware.php?id=967)
 
+
 CPU: MC68000P10, TMP68HC000N-16
+
+![image](https://user-images.githubusercontent.com/95372615/222963245-8eb7367a-0001-48b5-a9a0-59926d3d37ca.png)
+
 Sound CPU/MCU: HD647180X0FS6 (Hitachi Z180 Compatible CPU with internal 16k ROM), Z84C0006PEC (Z80), NEC V25
 Sound Chips:
 YM3812 + YM3014B (DAC)
